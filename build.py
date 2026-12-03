@@ -17,10 +17,13 @@ ORG = {
     'address': 'c/o Knackeriet, Sankt Paulsgatan 25, 118 48 Stockholm',
 }
 
-# Referensen till appen. Samma uppgifter står i appens
+# Referensen till appen. Version, år och DOI står också i appens
 # lib/services/citation.dart; ändra på båda ställena vid en ny version.
+# Författarna följer Zenodo-posten (Vestigio och Gustav Nilsson). I appen
+# står bara Vestigio – Gustavs beslut 2026-11.
 CITE = {
-    'author': 'Vestigio',
+    'author': 'Vestigio, &amp; Nilsson, G.',  # slutar med punkt; mallen lägger inte till någon
+    'bibtex_author': '{Vestigio} and Nilsson, Gustav',
     'version': '1.0.0',
     'year': '2026',
     'doi': '',  # t.ex. 10.5281/zenodo.1234567; tom = webbadressen används
@@ -149,6 +152,7 @@ def build():
             cite_link = ('https://doi.org/' + CITE['doi']
                          if CITE['doi'] else SITE)
             body = (body.replace('{{cite_author}}', CITE['author'])
+                        .replace('{{cite_bibtex_author}}', CITE['bibtex_author'])
                         .replace('{{cite_version}}', CITE['version'])
                         .replace('{{cite_year}}', CITE['year'])
                         .replace('{{cite_link}}', cite_link)

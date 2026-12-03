@@ -3,7 +3,8 @@
     <h2>Referera till FOCUS</h2>
     <p>Använder du FOCUS i en studie, en rapport eller ett examensarbete? Referera till appen så här (APA 7):</p>
 
-    <p class="cite">{{cite_author}}. ({{cite_year}}). <em>FOCUS</em> (Version {{cite_version}}) [Mobilapp]. <a href="{{cite_link}}">{{cite_link}}</a></p>
+    <p class="cite">{{cite_author}} ({{cite_year}}). <em>FOCUS</em> (Version {{cite_version}}) [Mobilapp]. <a href="{{cite_link}}">{{cite_link}}</a></p>
+    <p>FOCUS är utvecklad av Gustav Nilsson för Vestigio. Ange båda som upphovspersoner, som i referensen ovan.</p>
 
     <h3>Ange vilken version du använde</h3>
     <p>Skriv i metodavsnittet vilken version av appen och vilken plattform ni använde, till exempel ”FOCUS {{cite_version}} för iOS”. Versionen står i appen under Inställningar → Om appen. Där kan du också kopiera referensen.</p>
@@ -13,7 +14,7 @@
 
     <h3>BibTeX</h3>
 <pre class="cite">@software{vestigio_focus_{{cite_year}},
-  author  = {{Vestigio}},
+  author  = {{{cite_bibtex_author}}},
   title   = {FOCUS},
   version = {{{cite_version}}},
   year    = {{{cite_year}}},

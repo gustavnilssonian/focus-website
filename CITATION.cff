@@ -4,5 +4,7 @@ type: software
 title: FOCUS
 authors:
   - name: Vestigio
+  - family-names: Nilsson
+    given-names: Gustav
 version: 1.0.0
 url: "https://focus.vestigio.se"

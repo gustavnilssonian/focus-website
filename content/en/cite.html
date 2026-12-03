@@ -3,7 +3,8 @@
     <h2>How to cite FOCUS</h2>
     <p>Are you using FOCUS in a study, a report or a thesis? Cite the app like this (APA 7):</p>
 
-    <p class="cite">{{cite_author}}. ({{cite_year}}). <em>FOCUS</em> (Version {{cite_version}}) [Mobile app]. <a href="{{cite_link}}">{{cite_link}}</a></p>
+    <p class="cite">{{cite_author}} ({{cite_year}}). <em>FOCUS</em> (Version {{cite_version}}) [Mobile app]. <a href="{{cite_link}}">{{cite_link}}</a></p>
+    <p>FOCUS was developed by Gustav Nilsson for Vestigio. Please credit both as authors, as in the reference above.</p>
 
     <h3>State which version you used</h3>
     <p>In your methods section, state which version of the app and which platform you used, for example “FOCUS {{cite_version}} for iOS”. The version is shown in the app under Settings → About the app. You can also copy the reference there.</p>
@@ -13,7 +14,7 @@
 
     <h3>BibTeX</h3>
 <pre class="cite">@software{vestigio_focus_{{cite_year}},
-  author  = {{Vestigio}},
+  author  = {{{cite_bibtex_author}}},
   title   = {FOCUS},
   version = {{{cite_version}}},
   year    = {{{cite_year}}},
