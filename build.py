@@ -19,8 +19,8 @@ ORG = {
 
 # Referensen till appen. Version, år och DOI står också i appens
 # lib/services/citation.dart; ändra på båda ställena vid en ny version.
-# Författarna följer Zenodo-posten (Vestigio och Gustav Nilsson). I appen
-# står bara Vestigio – Gustavs beslut 2026-11.
+# Författarna följer Zenodo-posten (Vestigio och Gustav Nilsson), och
+# appens referens har samma författare.
 CITE = {
     'author': 'Vestigio, &amp; Nilsson, G.',  # slutar med punkt; mallen lägger inte till någon
     'bibtex_author': '{Vestigio} and Nilsson, Gustav',
